@@ -18,8 +18,6 @@ Yukarıdaki tuşlar [**Keycaps**](./keycaps/) koleksiyonundan. 20 tuşun her bir
 </details>
 
 <table width="100%">
-  <tr>
-    <td align="center">
       <br>
       <img src="https://komarev.com/ghpvc/?username=Whienus&label=PROFILE+VIEWS&color=408bff&style=for-the-badge"
            alt="Whienus profile views">
