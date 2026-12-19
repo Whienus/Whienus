@@ -16,3 +16,16 @@ Web arayüzleri geliştiriyorum. Klavyeyle rahatça gezilebilen tasarımlara ayr
 Yukarıdaki tuşlar [**Keycaps**](./keycaps/) koleksiyonundan. 20 tuşun her biri için üç farklı renkte SVG dosyası var.
 
 </details>
+
+<table width="100%">
+  <tr>
+    <td align="center">
+      <br>
+      <img src="https://komarev.com/ghpvc/?username=Whienus&label=PROFILE+VIEWS&color=408bff&style=for-the-badge"
+           alt="Whienus profile views">
+      <br>
+      <sub>Thanks for stopping by.</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
