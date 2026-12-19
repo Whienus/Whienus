@@ -7,6 +7,7 @@ Sometimes my favorite improvement is one less click.
 <details>
 <summary>Türkçe</summary>
 
+
 Sade arayüzler tasarlamayı ve günlük hayatta kullandığımız araçları daha keyifli hâle getiren küçük ayrıntılarla uğraşmayı seviyorum.
 
 Bazen bunun için tek bir tıklamayı ortadan kaldırmak yetiyor.
